@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shahanaj Khan</h1>
-<h3 align="center">3rd Year CSE Student | Full Stack Developer | DSA & AI Enthusiast 🚀</h3>
+<h3 align="center">4th Year CSE Student | Full Stack Developer | DSA & AI Enthusiast 🚀</h3>
 
 <!-- <p align="left">
   <img src="mio-akiyama-computer.gif"  alt="sahanajkhan" />
