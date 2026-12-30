@@ -12,9 +12,7 @@
 - 👨‍💻 Building AI + Full Stack Real-World Projects
 - 💬 Ask me about **React, Node.js, Express & C++ DSA**
 - 📫 How to reach me: **khanshahanaj621@gmail.com**
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1ehA9aZxfzeyfpMWXZaetGwS5FCmRRPp9/view?usp=sharing)
-
----
+  
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
